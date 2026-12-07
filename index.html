@@ -324,9 +324,13 @@ function home() {
 }
 
 function blog() {
+  const sortedPosts = [...POSTS].sort((a, b) =>
+    new Date(b.date || '1900-01-01') - new Date(a.date || '1900-01-01')
+  );
+
   app.innerHTML = `<div class="wrap">
     <h2>Blog</h2>
-    ${POSTS.map(p => `<a class="post" href="#/blog/${p.slug}">
+    ${sortedPosts.map(p => `<a class="post" href="#/blog/${p.slug}">
       <h3>${p.title}</h3>
       ${p.cat ? `<span class="cat">${p.cat}</span>` : ''}
       <p class="post-date">${formatDate(p.date)}</p>
