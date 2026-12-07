@@ -350,20 +350,18 @@ function post(slug) {
   </div>`;
 }
 
-function beyond() {
-  app.innerHTML = `<div class="wrap">
-    <h2>Beyond work</h2>
+function beyond() { const sortedPosts = [...BEYOND_POSTS].sort((a, b) => new Date(b.date || '1900-01-01') - new Date(a.date || '1900-01-01') );
+app.innerHTML = `<div class="wrap"> <h2>Beyond work</h2>
+<p>This is where I write about things I try, places I go, and just about anything else that catches my interest.</p>
 
-    <p>This is where I write about things I try, places I go, and just about anything else that catches my interest.</p>
-
-    ${BEYOND_POSTS.map(p => `
-      <a class="post" href="#/beyond/${p.slug}">
-        <h3>${p.title}</h3>
-        <span class="cat">${p.cat}</span>
-      </a>
-    `).join('')}
-  </div>`;
-}
+${sortedPosts.map(p => `
+  <a class="post" href="#/beyond/${p.slug}">
+    <h3>${p.title}</h3>
+    ${p.cat ? `<span class="cat">${p.cat}</span>` : ''}
+    <p class="post-date">${formatDate(p.date)}</p>
+  </a>
+`).join('')}
+</div>`; }
 
   function beyondPost(slug) {
   const p = BEYOND_POSTS.find(x => x.slug === slug);
@@ -372,7 +370,7 @@ function beyond() {
   app.innerHTML = `<div class="wrap">
     <a class="back" href="#/beyond">← Beyond work</a>
     <h2>${p.title}</h2>
-    <p class="meta">${p.cat || ''}</p>
+    <p class="meta">${[p.cat, formatDate(p.date)].filter(Boolean).join(' · ')}</p>
     ${md(p.body)}
   </div>`;
 }
