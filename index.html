@@ -330,6 +330,7 @@ function blog() {
 
   app.innerHTML = `<div class="wrap">
     <h2>Blog</h2>
+    <p> Breaking down industries and startups, exploring ideas, and sharing my takes. </p>
     ${sortedPosts.map(p => `<a class="post" href="#/blog/${p.slug}">
       <h3>${p.title}</h3>
       ${p.cat ? `<span class="cat">${p.cat}</span>` : ''}
