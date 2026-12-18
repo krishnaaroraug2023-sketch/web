@@ -39,9 +39,9 @@ Looking at the ingredients and watching how the bars were made, I realised just 
 
 From a business perspective, this doesn't make sense at all. Forget competitors, even consumers can make your products themselves. But for some reason I found that quite refreshing. It was a reminder that food is fundamentally simple. Its just about the ingredients, recipes and people behind it. 
 
-Every time I pick up a TWT bar now, I think a little differently about what's behind it. The people who made it, the ingredients that went into it, and the amount of work that goes into something I probably finish eating in five minutes.
+Every time I pick up a TWT bar now, I think a little differently about what's behind it. The people who made it, the ingredients that went into it, and the amount of work that goes into something I probably finish eating in fifteen seconds.
 
-It's funny how a two-hour drive on a rainy Saturday morning can change how you look at something you consume almost every day. I've attached some pictures from the visit below.
+It's funny how a two hour drive on a Saturday morning can change how you look at something you consume almost every day. I've attached some pictures from the visit below.
 
 TWT organises factory visits for consumers every once in a while. If you'd like to see it for yourself, join their insiders community.
 
