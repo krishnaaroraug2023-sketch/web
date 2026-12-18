@@ -319,7 +319,7 @@ function home() {
   <div class="wrap">
     <p>I use this space to write about ideas that catch my interest and anything that's on my mind.</p>
     <p>I've grown up in Delhi, and I'm currently studying economics at Ashoka University. I came to college knowing that I wanted to study economics, but unsure of what I wanted to do with it. Through my internships, I've had quite a range of experiences: from public policy at NITI Aayog to finance at Centrum Capital and finally startups at The Whole Truth.</p>
-    <p>I’ve come to the realisation that I'm particularly interested in the startup ecosystem. In Blogs, expect breakdowns of startups and industries that catch my eye, and my takes on them. In Beyond work, I write about things I read, experiences I've had, or just about anything I find interesting. </p>
+    <p>I’ve come to the realisation that I'm particularly interested in the startup ecosystem. In the blog, you can expect breakdowns of startups and industries that catch my eye, and my takes on them. In Beyond work, I write about things I read, experiences I've had, or just about anything I find interesting. </p>
     <p>Outside of work, I like to stay active. I love running and lifting, trekking or <a href="https://youtu.be/5yqRWCaTnqA" target="_blank" rel="noopener">skiing</a> when I get the chance. If you'd like to get in touch, you can email me at krishna.arora_ug2023@ashoka.edu.in</p>
   </div>`;
 }
@@ -356,8 +356,10 @@ function beyond() { const sortedPosts = [...BEYOND_POSTS].sort((a, b) => new
 app.innerHTML = `<div class="wrap"> <h2>Beyond work</h2>
 <p>This is where I write about things I find interesting, things I try, and just about anything else that catches my interest.</p>
 <p>While you're here, these are some open datasets I find super cool (I keep updating the list as and when I find new ones).</p> 
-<p>- [**PhonePe Pulse**](https://www.phonepe.com/pulse/): Aggregated and anonymised data of PhonePe, like average transaction values and types of transactions, down to the district level.</p>
-<p>- [**Naukri's Job Speak**](https://www.infoedge.in/InvestorRelations/NaukriJobSpeak): Not exactly an open dataset, but solid data backed reports on the job market, which sectors are hiring and where.</p>
+<p>
+  <a href="https://www.phonepe.com/pulse/" target="_blank" rel="noopener">PhonePe Pulse</a>,
+  <a href="https://www.infoedge.in/InvestorRelations/NaukriJobSpeak" target="_blank" rel="noopener">Naukri JobSpeak</a>.
+</p>
 
 ${sortedPosts.map(p => `
   <a class="post" href="#/beyond/${p.slug}">
