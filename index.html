@@ -331,7 +331,7 @@ function blog() {
 
   app.innerHTML = `<div class="wrap">
     <h2>Blog</h2>
-    <p> Breaking down industries and startups, exploring ideas, and sharing my takes. </p>
+    <p> Breaking down startups and and industries, and sharing my takes. </p>
     ${sortedPosts.map(p => `<a class="post" href="#/blog/${p.slug}">
       <h3>${p.title}</h3>
       ${p.cat ? `<span class="cat">${p.cat}</span>` : ''}
@@ -354,7 +354,10 @@ function post(slug) {
 
 function beyond() { const sortedPosts = [...BEYOND_POSTS].sort((a, b) => new Date(b.date || '1900-01-01') - new Date(a.date || '1900-01-01') );
 app.innerHTML = `<div class="wrap"> <h2>Beyond work</h2>
-<p>This is where I write about things I try, places I go, and just about anything else that catches my interest.</p>
+<p>This is where I write about things I find interesting, things I try, and just about anything else that catches my interest.</p>
+<p>While you're here, these are some open datasets I find super cool (I keep updating the list as and when I find new ones).</p> 
+<p>- [**PhonePe Pulse**](https://www.phonepe.com/pulse/): Aggregated and anonymised data of PhonePe, like average transaction values and types of transactions, down to the district level.</p>
+<p>- [**Naukri's Job Speak**](https://www.infoedge.in/InvestorRelations/NaukriJobSpeak): Not exactly an open dataset, but solid data backed reports on the job market, which sectors are hiring and where.</p>
 
 ${sortedPosts.map(p => `
   <a class="post" href="#/beyond/${p.slug}">
