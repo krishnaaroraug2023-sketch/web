@@ -9,15 +9,15 @@ In the final week of my internship at The Whole Truth, I got the chance to visit
 
 The factory is in Bhiwandi, an industrial hub on the outskirts of Mumbai. Going in, I wasn’t incredibly excited. Waking up at 6am on a Saturday morning to drive two hours in the rain, just to go see a “factory” doesn’t really sound like the ideal way to spend your weekend.
 
-Much to my surprise, the experience was nothing like I had expected. I was mind-blown, and left with a 10x increase in my love for the brand.
+Much to my surprise, the experience was nothing like I had expected. I was mindblown, and left with a 10x increase in my love for TWT.
 
 It’s hard to encapsulate the entire experience, but these were three things that stood out to me.
 
 ### 1. Machines vs Hands
 
-What do you envision when you hear the word “factory”? Probably machines, conveyor belts and operating equipment. That’s exactly what I had imagined too.
+What do you envision when you hear the word “factory”? Probably machines, conveyor belts and heavy operating equipment. That’s exactly what I had imagined too.
 
-But this was quite the opposite. The bars you consume are handmade by over 200 tais. From mixing the ingredients, to shaping and pressing them, to sprinkling the almond slices on top, almost every part of making the bar is done by a human. Protein powder, on the other hand, was almost fully mechanised, and it was interesting to see the contrast between the two.
+This was the complete opposite. The TWT bars you consume are handmade by over 200 tais. From mixing the ingredients, to shaping and pressing them, to sprinkling the almond slices on top, almost every part of making the bar is done by a human. (Protein powder, on the other hand, was almost fully mechanised, and it was interesting to see the contrast between the two.)
 
 What really got me was the scale they are doing this at. It’s one thing to have a small business that makes handmade products, but pushing out tens of thousands of handmade bars every day seems crazy to me.
 
@@ -37,7 +37,7 @@ For a brand whose core message is transparency, seeing that same transparency be
 
 Looking at the ingredients and watching how the bars were made, I realised just how simple the product actually is. There's no crazy machinery or elaborate process that you need to understand. You can make these bars at home too (protein powders, on the other hand, are a completely different story). This reminded me of a reel I saw about this: [Watch it here](https://www.instagram.com/reels/DXHQAN6AavU/)
 
-From a business perspective, this doesn't make sense at all. Forget competitors, even consumers can make your products themselves. But for some reason I found that quite refreshing. It was a reminder that food is fundamentally simple. Sometimes its just about the ingredients, recipes and people. 
+From a business perspective, this doesn't make sense at all. Forget competitors, even consumers can make your products themselves. But for some reason I found that quite refreshing. It was a reminder that food is fundamentally simple. Its just about the ingredients, recipes and people behind it. 
 
 Every time I pick up a TWT bar now, I think a little differently about what's behind it. The people who made it, the ingredients that went into it, and the amount of work that goes into something I probably finish eating in five minutes.
 
