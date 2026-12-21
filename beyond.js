@@ -81,7 +81,9 @@ One of the earliest VC investments ever made was in this company called Fairchil
 
 Forget the PayPal mafia, the scale and reach of the Fairchild mafia is in a different league. Intel, AMD, a dozen other semiconductor startups, along with VCs like Sequoia and Kleiner Perkins trace their roots back to Fairchild. The second order effects of this have been huge, with Sequoia and Kleiner Perkins having funded some of the biggest names in silicon valley we see today. 
 
-In my eyes, startup mafias are the product of a flywheel created by extraordinary VC bets. Capital and talent follow each other, with 0->1 journeys and problems to be solved at population scale. On top of this, there is extreme wealth creation and strong networks, giving people conviction to build. And then VC money flows back in, creating this amazing flywheel. As India’s VC & startup ecosystem grows, this flywheel will do wonders. If you're looking to understand the A to Z of the startup ecosystem, I'd definitely recommend reading *The Power Law*. 
+In my eyes, startup mafias are the product of a flywheel created by extraordinary VC bets. Capital and talent follow each other, with 0->1 journeys and problems to be solved at population scale. On top of this, there is extreme wealth creation and strong networks, giving people conviction to build. And then VC money flows back in, creating this amazing flywheel. As India’s VC & startup ecosystem grows, this flywheel will do wonders. 
+
+If you're looking to understand the A to Z of the startup ecosystem, I'd definitely recommend reading *The Power Law*. 
 `
 },
 ];
