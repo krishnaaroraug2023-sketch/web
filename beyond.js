@@ -21,7 +21,7 @@ This was the complete opposite. The TWT bars you consume are handmade by over 20
 
 What really got me was the scale they are doing this at. It’s one thing to have a small business that makes handmade products, but pushing out tens of thousands of handmade bars every day seems crazy to me.
 
-![Tais shaping and pressing the bars](images/handmade-1.jpg)
+![Tais shaping and pressing the bars](/images/handmade-1.jpg)
 
 ### 2. The encouragement to document everything
 
