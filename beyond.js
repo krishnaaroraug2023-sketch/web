@@ -63,6 +63,8 @@ TWT organises factory visits for consumers every once in a while. If you'd like 
 
 Last week, I was in Bangalore for Ashoka’s *Bangalore startup immersion*. Over the course of two days, a bunch of students interacted with VCs,  founders, and senior executives at startups. We visited a range of companies; from fintechs like Phonepe to consumer brands like Mensa and even spacetech startups like Pixxel.
 
+![With Rahul Chari at the PhonePe office](images/phonepe-1)
+
 As I attended more and more sessions, I began to notice a pattern. Atleast 75% of the people we had interacted with had previously worked in Flipkart during the early/mid 2010s. Dipanjan Basu (Fireside Ventures), Rahul Chari (Phonepe Co-founder), Neeraj Singh (Groww Co-founder) and Ankit Nagori (Curefoods founder), all had the one common thread tying them all together: Flipkart. The Flipkart Mafia (or Flipsters, as some of them like to call themselves) is wildly successful. When we asked them what the secret sauce was at Flipkart, most founders said something along these lines: 
 
 
@@ -76,7 +78,7 @@ Heading back to Delhi, I began reading this book called *The Power Law: Venture 
 
 One of the earliest popular VC investments ever made was in this company called Fairchild Semiconductor. A group of 8 engineers left their boss William Shockley (a well renowned Nobel laureate), and started something of their own. An investment banker named Arthur Rock helped them raise capital, purely based on their pedigree and vision. As I was reading, this statistic stood out to me: 
 
-IMG_0932.heic
+![Chapter 2 of The Power Law](images/fairchild-1)
 
 Forget the PayPal mafia, the scale and reach of the Fairchild mafia is in a different league. Intel, AMD, a dozen other semiconductor startups, along with VCs like Sequoia and Kleiner Perkins trace their roots back to Fairchild. The second order effects of this have been huge, with Sequoia and Kleiner Perkins having funded some of the biggest names in silicon valley we see today. 
 
