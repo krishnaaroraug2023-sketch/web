@@ -83,7 +83,7 @@ Forget the PayPal mafia, the scale and reach of the Fairchild mafia is in a diff
 
 In my eyes, startup mafias are the product of a flywheel created by extraordinary VC bets. Capital and talent follow each other, with 0->1 journeys and problems to be solved at population scale. On top of this, there is extreme wealth creation and strong networks, giving people conviction to build. And then VC money flows back in, creating this amazing flywheel. As India’s VC & startup ecosystem grows, this flywheel will do wonders. 
 
-If you're looking to understand the A to Z of the startup ecosystem, I'd definitely recommend reading *The Power Law*. 
+If you're looking to understand the A to Z of the VC ecosystem, I'd definitely recommend reading *The Power Law*. 
 `
 },
 ];
