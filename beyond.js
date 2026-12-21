@@ -60,7 +60,6 @@ TWT organises factory visits for consumers every once in a while. If you'd like 
   cat: "Startups & Venture Capital",
   date: "2026-12-21",
   body: `
-**The Mafia Effect **
 
 Last week, I was in Bangalore for Ashoka’s *Bangalore startup immersion*. Over the course of two days, a bunch of students interacted with VCs,  founders, and senior executives at startups. We visited a range of companies; from fintechs like Phonepe to consumer brands like Mensa and even spacetech startups like Pixxel.
 
