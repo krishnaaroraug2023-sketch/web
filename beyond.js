@@ -78,7 +78,7 @@ Heading back to Delhi, I began reading this book called *The Power Law: Venture 
 
 One of the earliest popular VC investments ever made was in this company called Fairchild Semiconductor. A group of 8 engineers left their boss William Shockley (a well renowned Nobel laureate), and started something of their own. An investment banker named Arthur Rock helped them raise capital, purely based on their pedigree and vision. As I was reading, this statistic stood out to me: 
 
-![Chapter 2 of The Power Law](images/fairchild-1.heic)
+![Chapter 2 of The Power Law](images/fairchild-1.jpg)
 
 Forget the PayPal mafia, the scale and reach of the Fairchild mafia is in a different league. Intel, AMD, a dozen other semiconductor startups, along with VCs like Sequoia and Kleiner Perkins trace their roots back to Fairchild. The second order effects of this have been huge, with Sequoia and Kleiner Perkins having funded some of the biggest names in silicon valley we see today. 
 
