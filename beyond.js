@@ -53,4 +53,35 @@ TWT organises factory visits for consumers every once in a while. If you'd like 
 
 `
 },
+
+  {
+  slug: "the-mafia-effect",
+  title: "The Mafia Effect",
+  cat: "Startups & Venture Capital",
+  date: "2026-12-21",
+  body: `
+**The Mafia Effect **
+
+Last week, I was in Bangalore for Ashoka’s *Bangalore startup immersion*. Over the course of two days, a bunch of students interacted with VCs,  founders, and senior executives at startups. We visited a range of companies; from fintechs like Phonepe to consumer brands like Mensa and even spacetech startups like Pixxel.
+
+As I attended more and more sessions, I began to notice a pattern. Atleast 75% of the people we had interacted with had previously worked in Flipkart during the early/mid 2010s. Dipanjan Basu (Fireside Ventures), Rahul Chari (Phonepe Co-founder), Neeraj Singh (Groww Co-founder) and Ankit Nagori (Curefoods founder), all had the one common thread tying them all together: Flipkart. The Flipkart Mafia (or Flipsters, as some of them like to call themselves) is wildly successful. When we asked them what the secret sauce was at Flipkart, most founders said something along these lines: 
+
+
+Flipkart simply had insane talent density. Back in the 2010’s, the amount of VC money flowing into Flipkart was huge. For context, in 2012 Flipkart had $180m in funding, while Zomato had $6m, Snapdeal had $50m, and Ola had $8m. These massive amounts of capital were able to attract some incredibly smart people. In fact, it was funny hearing Neeraj Singh recollect the time when Flipkart was trying to hire him in 2011. He initially had little to no intention of joining, but the moment he heard the pay hike he was getting, he took the job with his eyes closed. 
+
+Many of the early hires had a lot of ownership and 0 -> 1 journeys. A few of the founders, for example, recalled how setting up the returns feature on Flipkart orders taught them so much about how to operate. Almost all of these were “population scale” problems, giving them amazing learnings and conviction to build. Finally, the network and access to co-founders. Groww, Udaan, PhonePe, Cult Fit were all founded by teams of ex-Flipkart employees. 
+
+While Flipkart is probably India’s most successful startup mafia, the most notorious one of them all is the PayPal Mafia. The amount of companies that have come out of the PayPal mafia is astonishing: Tesla, SpaceX, YouTube, Linkedin, Palantir, the list goes on.
+
+Heading back to Delhi, I began reading this book called *The Power Law: Venture Capital and the Making of the New Future*, given to us by the team from our visit to Iron Pillar. The book is essentially a breakdown of the VC landscape, its origins and how it has evolved over time. 
+
+One of the earliest popular VC investments ever made was in this company called Fairchild Semiconductor. A group of 8 engineers left their boss William Shockley (a well renowned Nobel laureate), and started something of their own. An investment banker named Arthur Rock helped them raise capital, purely based on their pedigree and vision. As I was reading, this statistic stood out to me: 
+
+IMG_0932.heic
+
+Forget the PayPal mafia, the scale and reach of the Fairchild mafia is in a different league. Intel, AMD, a dozen other semiconductor startups, along with VCs like Sequoia and Kleiner Perkins trace their roots back to Fairchild. The second order effects of this have been huge, with Sequoia and Kleiner Perkins having funded some of the biggest names in silicon valley we see today. 
+
+Startup mafias are the product of a flywheel created by extraordinary VC bets. Capital and talent follow each other, with 0->1 journeys and problems to be solved at population scale. On top of this, there is extreme wealth creation and strong networks, giving people conviction to build. And then VC money flows back in, creating this amazing flywheel. As India’s VC & startup ecosystem grows, this flywheel will do wonders.
+`
+},
 ];
