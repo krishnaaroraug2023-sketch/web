@@ -61,7 +61,7 @@ TWT organises factory visits for consumers every once in a while. If you'd like 
   date: "2026-12-21",
   body: `
 
-Last week, I was in Bangalore for Ashoka’s *Bangalore startup immersion*. Over the course of two days, a few students interacted with VCs,  founders, and senior executives at startups. We visited a range of companies; from fintechs like Phonepe to consumer brands like Mensa and even spacetech startups like Pixxel.
+Last week, I was in Bangalore for Ashoka’s *Bangalore startup immersion*. Over the course of two days, a few of us students interacted with VCs,  founders, and senior executives at startups. We visited a range of companies; from fintechs like Phonepe to consumer brands like Mensa and even spacetech startups like Pixxel.
 
 ![With Rahul Chari at the PhonePe office](images/phonepe-1.png)
 
