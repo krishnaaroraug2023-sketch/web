@@ -75,7 +75,7 @@ While Flipkart is probably India’s most successful startup mafia, the most not
 
 Heading back to Delhi, I began reading this book called *The Power Law: Venture Capital and the Making of the New Future*, given to us by the team from our visit to Iron Pillar. The book is essentially a breakdown of the VC landscape, its origins and how it has evolved over time. 
 
-One of the earliest popular VC investments ever made was in this company called Fairchild Semiconductor back in 1957. A group of 8 engineers left their boss William Shockley (a well renowned Nobel laureate), and started something of their own. An investment banker named Arthur Rock helped them raise capital, purely based on their pedigree and vision. As I was reading, this statistic stood out to me: 
+One of the earliest VC investments ever made was in this company called Fairchild Semiconductor back in 1957. A group of 8 engineers left their boss William Shockley (a well renowned Nobel laureate), and started something of their own. An investment banker named Arthur Rock helped them raise capital, purely based on their pedigree and vision. As I was reading, this statistic stood out to me: 
 
 ![Chapter 2 of The Power Law](images/fairchild-1.jpg)
 
