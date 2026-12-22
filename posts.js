@@ -92,7 +92,7 @@ That's where it can drive huge growth.
   cat: "Consumer / Health",
   date: "2026-11-15",
   body: `
-This is my dog, Muffin. She was born in 2012 and is 14 years old. Over the last 14 years, I've experienced how raising a dog has changed in India. What used to be visits to the neighbourhood vet have now become visits to chains like Zigly. What was once a simple *gadda* serving as her bed is now a plush bed from Heads Up For Tails. And what used to be her 5pm snack: unbranded biscuits is now yak milk chews from Dogsee Chew. 
+This is my dog Muffin, who was born in 2012. Over the last 14 years, I've experienced how raising a dog has changed in India. What used to be visits to the neighbourhood vet have now become visits to chains like Zigly. What was once a simple *gadda* serving as her bed is now a plush bed from Heads Up For Tails. And what used to be her 5pm snack: unbranded biscuits is now yak milk chews from Dogsee Chew. 
 
 If you’ve been a pet parent over the last decade, I’m sure you’ve experienced something exactly like this as well.
 
